@@ -221,7 +221,7 @@
             "title": null,
             "axis": {
               "labelAngle": 0,
-              "labelExpr": "slice(datum.label, 5) === 'Q1' ? slice(datum.label, 0, 4) : ''"
+              "labelExpr": "slice(datum.label, 5) === 'Q1' && toNumber(slice(datum.label, 0, 4)) % 2 === 1 ? slice(datum.label, 0, 4) : ''"
             }
           },
           "y": {
