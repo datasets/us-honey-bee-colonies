@@ -1,0 +1,265 @@
+{
+  "name": "us-honey-bee-colonies",
+  "title": "US honey bee colonies and losses",
+  "description": "Honey bee colonies, colonies lost and colonies added in each US state every quarter since 2015, with the share hit by varroa mites, pesticides and other stressors. Beekeepers lost 455,000 colonies in early 2026 yet started the year with 6% more than in 2025.",
+  "keywords": [
+    "honey bee colonies",
+    "bee colony losses",
+    "beekeeping statistics",
+    "varroa mites",
+    "usda nass honey bees",
+    "colony collapse"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US federal government (USDA National Agricultural Statistics Service).",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "USDA National Agricultural Statistics Service, Honey Bee Colonies (annual releases 2016-2026), via ESMIS",
+      "path": "https://esmis.nal.usda.gov/publication/honey-bee-colonies"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/colonies-by-quarter.csv",
+      "name": "colonies",
+      "title": "Honey bee colonies, losses and additions by state and quarter (operations with five or more colonies)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "quarter",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "Calendar quarter, e.g. 2026-Q1.",
+            "constraints": {
+              "pattern": "[0-9]{4}-Q[1-4]"
+            }
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State, 'Other States' (NASS's group of states not shown separately) or 'United States'."
+          },
+          {
+            "name": "colonies_start",
+            "type": "number",
+            "description": "Colonies on the first day of the quarter.",
+            "unit": "colonies"
+          },
+          {
+            "name": "colonies_max",
+            "type": "number",
+            "description": "Maximum colonies during the quarter: start colonies plus colonies moved into the state (empty for the US total).",
+            "unit": "colonies"
+          },
+          {
+            "name": "colonies_lost",
+            "type": "number",
+            "description": "Colonies lost during the quarter.",
+            "unit": "colonies"
+          },
+          {
+            "name": "percent_lost",
+            "type": "number",
+            "description": "Lost colonies as a percent of the maximum (for the US, of the start colonies).",
+            "unit": "percent"
+          },
+          {
+            "name": "colonies_added",
+            "type": "number",
+            "description": "Colonies added during the quarter (new colonies, for example by splitting).",
+            "unit": "colonies"
+          },
+          {
+            "name": "colonies_renovated",
+            "type": "number",
+            "description": "Surviving colonies requeened or given new bees.",
+            "unit": "colonies"
+          },
+          {
+            "name": "percent_renovated",
+            "type": "number",
+            "description": "Renovated colonies as a percent of the maximum (for the US, of the start colonies).",
+            "unit": "percent"
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "NASS symbols behind empty cells, by column: zero, less than half the unit, not applicable, withheld or not available."
+          },
+          {
+            "name": "release",
+            "type": "date",
+            "description": "Date of the NASS release the row comes from (the latest that covers the quarter)."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/stressors-by-quarter.csv",
+      "name": "stressors",
+      "title": "Percent of honey bee colonies affected by stressors, by state and quarter",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "quarter",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "Calendar quarter, e.g. 2026-Q1.",
+            "constraints": {
+              "pattern": "[0-9]{4}-Q[1-4]"
+            }
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State, 'Other States' (NASS's group of states not shown separately) or 'United States'."
+          },
+          {
+            "name": "varroa_mites",
+            "type": "number",
+            "description": "Percent of colonies affected by varroa mites at any time in the quarter.",
+            "unit": "percent"
+          },
+          {
+            "name": "other_pests_parasites",
+            "type": "number",
+            "description": "Other pests and parasites (tracheal mites, nosema, hive beetle, wax moths, etc.).",
+            "unit": "percent"
+          },
+          {
+            "name": "diseases",
+            "type": "number",
+            "description": "Diseases (foulbrood, chalkbrood, viruses, etc.).",
+            "unit": "percent"
+          },
+          {
+            "name": "pesticides",
+            "type": "number",
+            "description": "Pesticides.",
+            "unit": "percent"
+          },
+          {
+            "name": "other",
+            "type": "number",
+            "description": "Other causes (weather, starvation, poor forage, queen failure, etc.).",
+            "unit": "percent"
+          },
+          {
+            "name": "unknown",
+            "type": "number",
+            "description": "Unknown causes.",
+            "unit": "percent"
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "NASS symbols behind empty cells, by column: zero, less than half the unit, not applicable, withheld or not available."
+          },
+          {
+            "name": "release",
+            "type": "date",
+            "description": "Date of the NASS release the row comes from (the latest that covers the quarter)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "lost-per-quarter",
+      "title": "US beekeepers lost 455,000 colonies in early 2026 yet started the year with 6% more than in 2025",
+      "description": "Honey bee colonies lost per quarter in the US (operations with five or more colonies), thousands, 2015-2026; January-March in black. Losses are replaced by splitting surviving colonies, mostly in spring; April-June 2019 was not surveyed.",
+      "resources": [
+        "colonies"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.state === 'United States' && datum.colonies_lost != null && datum.colonies_lost !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.colonies_lost) / 1000",
+            "as": "k"
+          },
+          {
+            "calculate": "slice(datum.quarter, 5) === 'Q1' ? 'January-March' : 'Other quarters'",
+            "as": "season"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "quarter",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "labelExpr": "slice(datum.label, 5) === 'Q1' ? slice(datum.label, 0, 4) : ''"
+            }
+          },
+          "y": {
+            "field": "k",
+            "type": "quantitative",
+            "title": "Colonies lost in the quarter (thousands)"
+          },
+          "color": {
+            "field": "season",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "January-March",
+                "Other quarters"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "quarter",
+              "title": "Quarter"
+            },
+            {
+              "field": "colonies_lost",
+              "title": "Colonies lost"
+            },
+            {
+              "field": "percent_lost",
+              "title": "% lost"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "releases/hcny0726.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796006/hcny0726.zip",
+      "bytes": 23485,
+      "sha256": "84f2a8d0af4b98f5ea30e317f38938eddd349e3f767ff284f12318d692d5e08f"
+    },
+    {
+      "name": "releases/BeeColonies-08-01-2017.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/3j333527w/pv63g309z/BeeColonies-08-01-2017.zip",
+      "bytes": 36442,
+      "sha256": "31bdb7f8a9b4f86d3a1f838bdacd4b6528fe69ff3a5c807dfc85646ab557dfc2"
+    },
+    {
+      "name": "releases/hcny0824.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/4j03fq210/np195201x/hcny0824.zip",
+      "bytes": 32388,
+      "sha256": "68a713b25923092828c0691a41de27d0cb44657504ab31230084ffb8bceca04f"
+    },
+    {
+      "name": "releases/hcny0823.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/4m90gc28p/w3764r06j/hcny0823.zip",
+      "bytes": 32476,
+      "sha256": "c58dcbd176c849bb3f197b6fc3eefc1e1dde90c67635219bbcf8fb88eb89a737"
+    },
+    {
+      "name": "releases/hcny0821.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/8g84nk42x/4x51jh39q/hcny0821.zip",
+      "bytes": 32730,
+      "sha256": "2a44f6af7546c075e4e872f79d6c16d00e7b738c1fc28c52bd30a3459691dd27"
+    },
+    {
+      "name": "releases/hcny0819.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/f7623q868/j9602c20w/hcny0819.zip",
+      "bytes": 28402,
+      "sha256": "de89568582cbf0da457020153d7e333b7cc95f6217371cbe2055e5574f248ce4"
+    },
+    {
+      "name": "releases/BeeColonies-08-01-2018.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/jq085n95f/xp68kk110/BeeColonies-08-01-2018.zip",
+      "bytes": 36752,
+      "sha256": "ab548505b6d5025688552d9afc27b2cd1dd3a9145a189f18607ee62844ec8a75"
+    },
+    {
+      "name": "releases/hcny0822.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/kh04fx05c/rf560f825/hcny0822.zip",
+      "bytes": 32690,
+      "sha256": "49c68edc6d8c6817544e94936a9433b018736594daf12a2de27bfd6b3c784839"
+    },
+    {
+      "name": "releases/hcny0820.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/nc5819380/f4753513r/hcny0820.zip",
+      "bytes": 31293,
+      "sha256": "6bfd4e5fe6ff46d18199f7272aaca8c9d94e631436836f2377695ae96b1a2f08"
+    },
+    {
+      "name": "releases/BeeColonies-05-12-2016.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/p2676z253/g158bk84f/BeeColonies-05-12-2016.zip",
+      "bytes": 31163,
+      "sha256": "280638e22e1c785baecb23fc1359ad321fe311b1ba95f4b75b7d693ef84c7028"
+    },
+    {
+      "name": "releases/hcny0825.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/rn301137d/w0894985t/pk02fb17m/hcny0825.zip",
+      "bytes": 26564,
+      "sha256": "e3134b90b21027ef55177ba44f3dd0b21a08abf2ace21bd5c83f338ba784ce5a"
+    }
+  ]
+}
