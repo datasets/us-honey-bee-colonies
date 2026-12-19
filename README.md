@@ -1,4 +1,4 @@
-Honey bee colonies, colonies lost and colonies added in each US state every quarter since 2015, with the share hit by varroa mites, pesticides and other stressors. Beekeepers lost 455,000 colonies in early 2026 yet started the year with 6% more than in 2025. From the US Department of Agriculture's National Agricultural Statistics Service (NASS).
+US beekeepers lost 455,000 honey bee colonies in early 2026 yet started the year with 6% more than in 2025. Colonies, colonies lost and colonies added in each state every quarter since 2015, with the share hit by varroa mites, pesticides and other stressors. From the US Department of Agriculture's National Agricultural Statistics Service (NASS).
 
 This is a frozen snapshot of NASS's releases from 2016 to August 2026, retrieved on 19 December 2026 (see Upkeep).
 
