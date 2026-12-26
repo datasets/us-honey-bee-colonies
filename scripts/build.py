@@ -40,6 +40,13 @@ def release_date(path):  # from the tables' first title line: "Honey Bee Colonie
 
 
 cols, strs = {}, {}
+
+
+def replace_quarter(target, quarter):  # a later release replaces the whole quarter: a state it no longer lists is in its "Other States"
+    for k in [k for k in target if k[0] == quarter]:
+        del target[k]
+
+
 for z in sorted(glob.glob(str(ROOT / "archive" / "releases" / "*.zip")), key=release_date):
     rel = release_date(z)
     zf = zipfile.ZipFile(z)
@@ -64,6 +71,7 @@ for z in sorted(glob.glob(str(ROOT / "archive" / "releases" / "*.zip")), key=rel
             fail(f"{n}: units changed {units[0]}")
         fields = COL_FIELDS if kind == "colonies" else STR_FIELDS
         target = cols if kind == "colonies" else strs
+        replace_quarter(target, quarter)
         seen = set()
         for r in rows:
             if len(r) < 3 or r[1] != "d":

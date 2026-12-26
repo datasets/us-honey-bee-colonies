@@ -12,13 +12,13 @@ This is a frozen snapshot of NASS's releases from 2016 to August 2026, retrieved
 
 ### data/colonies-by-quarter.csv
 
-One row per state (plus "Other States" and the United States) and quarter, 2015-Q1 to 2026-Q2 (1,954 rows), for operations with five or more colonies: colonies at the start of the quarter, the maximum during it, colonies lost, percent lost, colonies added, colonies renovated (requeened or given new bees) and percent renovated.
+One row per state (plus "Other States" and the United States) and quarter, 2015-Q1 to 2026-Q2 (1,952 rows), for operations with five or more colonies: colonies at the start of the quarter, the maximum during it, colonies lost, percent lost, colonies added, colonies renovated (requeened or given new bees) and percent renovated.
 
 ### data/stressors-by-quarter.csv
 
 The same states and quarters: percent of colonies affected at any time in the quarter by varroa mites, other pests and parasites, diseases, pesticides, other causes and unknown causes (a colony can be affected by more than one).
 
-Each annual release repeats the previous year's quarters; where they overlap, the latest release is used and its date is in `release`. NASS symbols ("-" zero, "(Z)" less than half the unit, "(X)" not applicable, "(D)" withheld, "(NA)" not available) become empty cells with the meaning in `flags`. Values are otherwise copied unchanged.
+Each annual release repeats the previous year's quarters; where they overlap, the latest release is used for the whole quarter and its date is in `release`. NASS symbols ("-" zero, "(Z)" less than half the unit, "(X)" not applicable, "(D)" withheld, "(NA)" not available) become empty cells with the meaning in `flags`. Values are otherwise copied unchanged.
 
 ## Caveats
 
