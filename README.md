@@ -4,7 +4,7 @@ This is a frozen snapshot of NASS's releases from 2016 to August 2026, retrieved
 
 ## What stands out
 
-- **Most losses are made good, but not every year.** Beekeepers lose 1.3 to 1.7 million colonies a year (full years 2015-2025, leaving out 2019) and split surviving colonies to rebuild. In 2025 they added more than they lost, and colonies rose from 2.64 million on 1 January 2025 to 2.81 million a year later. In 2021, 2022 and 2023 they lost more than they added.
+- **Most losses are made good, but not every year.** Beekeepers lose 1.3 to 1.7 million colonies a year (full years 2015-2025, leaving out 2019) and split surviving colonies to rebuild. In 2025 they added more than they lost, and colonies rose from 2.64 million on 1 January 2025 to 2.81 million a year later. In 2015, 2021, 2022 and 2023 they lost more than they added.
 - **Early 2026 was a setback.** They lost 455,000 colonies from January to March, the most in a quarter since early 2021, and on 1 April had 1% fewer than a year earlier (2.84 million against 2.88 million).
 - **Heavy losses in every season.** January-March losses ran 12-18% of colonies over 2015-2026, and October-December losses were as large or larger in about half the years.
 - **Varroa mites are the main stressor**, affecting 22-28% of colonies in each quarter of 2025-26, more than pesticides, diseases or other pests.
