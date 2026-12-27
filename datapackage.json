@@ -1,7 +1,7 @@
 {
   "name": "us-honey-bee-colonies",
   "title": "US honey bee colonies and losses",
-  "description": "US beekeepers lost 455,000 honey bee colonies in early 2026 yet started the year with 6% more than in 2025. Colonies, colonies lost and colonies added in each state every quarter since 2015, with the share hit by varroa mites, pesticides and other stressors.",
+  "description": "US beekeepers lost 1.3 million honey bee colonies in 2025 yet ended the year with 6% more than they started with. Colonies, colonies lost and colonies added in each state every quarter since 2015, with the share hit by varroa mites, pesticides and other stressors.",
   "keywords": [
     "honey bee colonies",
     "bee colony losses",
@@ -189,8 +189,8 @@
   "views": [
     {
       "name": "lost-per-quarter",
-      "title": "US beekeepers lost 455,000 colonies in early 2026 yet started the year with 6% more than in 2025",
-      "description": "Honey bee colonies lost per quarter in the US (operations with five or more colonies), thousands, 2015-2026; January-March in black. Losses are replaced by splitting surviving colonies, mostly in spring; April-June 2019 was not surveyed.",
+      "title": "US beekeepers lost 1.3 million colonies in 2025 yet ended the year with 6% more than they started with",
+      "description": "Honey bee colonies lost per quarter in the US (operations with five or more colonies), thousands, 2015-2026; January-March in black. Most losses are replaced by splitting surviving colonies, mostly in spring; April-June 2019 was not surveyed.",
       "resources": [
         "colonies"
       ],
